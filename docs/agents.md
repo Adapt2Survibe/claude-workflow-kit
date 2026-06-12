@@ -1,5 +1,7 @@
 # The six agents — one lens each, directly usable
 
+[← Kit README](../README.md) · [All docs](README.md)
+
 These are the reviewers behind [`/gauntlet`](gauntlet.md) and [`/rev`](rev.md) — but every one is also a standalone tool. Mention one in chat (type `@agent-` and pick it, e.g. `@agent-chris-workflow:red-team-reviewer`) or just describe a matching task ("red-team this plan", "review this reply before I post"). Each reads your artifact through a single fixed lens and returns a short, blunt punch list. None of them edit your files — they critique, you decide. Reach for one directly when you want a single targeted opinion fast, rather than the full reviewer wall.
 
 ## Which one do I pick?
@@ -41,3 +43,7 @@ This one is richer than the others — say which mode you want:
 **Can I use these without the skills?** Yes — every agent is directly dispatchable. The skills are routers that bundle several of them; the agents are standalone.
 
 **Can I run more than one on the same thing?** Yes — that's literally what `/gauntlet` does (design + longevity + red-team in parallel, findings merged). Manually stacking two complementary lenses works the same way.
+
+---
+
+**Up next:** [/gauntlet — the reviewer wall they power](gauntlet.md) · [/rev — the router that dispatches them](rev.md) · [/first-principles](first-principles.md) · [Tips & FAQ](tips-and-faq.md) · [All docs](README.md)

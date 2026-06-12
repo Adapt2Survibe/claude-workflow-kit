@@ -1,5 +1,7 @@
 # /make-it-exist — ship the skeleton
 
+[← Kit README](../README.md) · [All docs](README.md)
+
 > Turns a locked `plan.md` into a real, committed project skeleton — directory tree, stub files, security gates, and a first git commit — while explicitly refusing to write any actual implementation.
 
 ## What it's really for
@@ -36,3 +38,7 @@ Install dependencies. Write tests, CI, or deploy scripts. Modify your shell conf
 **Why won't it write the code while it's at it?** The verification step literally checks that no file contains implementation logic — a working feature that wasn't in the plan is a *failure signal*. Implementation belongs to the next session, armed with the placeholders.
 
 **No plan.md yet?** Write one first — by hand, or distilled from whatever brainstorm/foundation doc you have. The skill ships from `plan.md` specifically.
+
+---
+
+**Up next:** [scaffold-project — the lightweight sibling](starter-tools.md) · [/retro & /restart](retro-and-restart.md) · [/first-principles — pressure-test the plan first](first-principles.md) · [Tips & FAQ](tips-and-faq.md) · [All docs](README.md)

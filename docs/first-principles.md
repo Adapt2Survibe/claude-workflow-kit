@@ -1,5 +1,7 @@
 # /first-principles — find the real floor
 
+[← Kit README](../README.md) · [All docs](README.md)
+
 > A reasoning sparring partner that strips a decision or cost down to its irreducible floor (the "Idiot Index" method), so you can see how far above the true minimum your current answer sits.
 
 ## What it's really for
@@ -60,3 +62,7 @@ For client or confidential work, keep the entry generic or skip it (the skill an
 **Does it fire on its own?** No — deliberate invocation only. It's forbidden from interrupting normal work just because someone said "industry standard."
 
 **Related:** the [`first-principles-reviewer` agent](agents.md) runs this protocol *retroactively* against things already built, and [`/gauntlet`](gauntlet.md) auto-seats it on architectural-direction reviews.
+
+---
+
+**Up next:** [The six agents — the reviewer’s three modes](agents.md) · [/rev — the drift check](rev.md) · [/gauntlet — the conditional seat](gauntlet.md) · [Tips & FAQ](tips-and-faq.md) · [All docs](README.md)

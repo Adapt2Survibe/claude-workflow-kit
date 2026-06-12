@@ -1,5 +1,7 @@
 # /rev — the post-build review router
 
+[← Kit README](../README.md) · [All docs](README.md)
+
 > Run it after you build something. It figures out whether you changed code, a plan, or a skill/agent definition, and dispatches the right specialist reviewers — it never reviews anything itself.
 
 ## What it's really for
@@ -46,3 +48,7 @@ Alongside every run, `/rev` searches the diff scope plus your `open-work/` and `
 **When do I use `/rev` vs `/gauntlet`?** Blast radius. Current-project work → `/rev`. Anything a future session will execute unsupervised, or an architectural call that's hard to reverse → [`/gauntlet`](gauntlet.md).
 
 **Can I make it review a specific thing instead of the diff?** Yes — pass a path (plan mode and agent mode both accept one).
+
+---
+
+**Up next:** [/gauntlet — when the stakes are higher](gauntlet.md) · [/first-principles — where Floor Contracts come from](first-principles.md) · [The six agents](agents.md) · [Tips & FAQ](tips-and-faq.md) · [All docs](README.md)

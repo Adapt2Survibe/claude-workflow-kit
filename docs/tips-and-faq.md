@@ -1,5 +1,7 @@
 # Tips, workflows, and FAQ
 
+[← Kit README](../README.md) · [All docs](README.md)
+
 No single skill in this kit is the product — the product is the loop they form. This page documents the connective tissue: how the tools chain, the habits that make them pay off, and the questions everyone asks.
 
 ## The master concept: blast radius
@@ -59,3 +61,7 @@ Correct — `external-contribution-reviewer` and `prose-reviewer` aren't routed 
 
 **What's the one hard dependency again?**
 `python3` on your PATH — `/gauntlet`'s grounding-check and `/restart`'s session scanner both run bundled python3 scripts. Everything else is bundled or optional.
+
+---
+
+**Up next:** [All docs](README.md) · [Kit README](../README.md)

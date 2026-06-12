@@ -1,5 +1,7 @@
 # /gauntlet — the pre-install reviewer wall
 
+[← Kit README](../README.md) · [All docs](README.md)
+
 > Runs three (sometimes four) independent reviewers in parallel against a high-stakes plan, agent, hook, or config, then merges their findings into one install / revise / abandon verdict.
 
 ## What it's really for
@@ -62,3 +64,7 @@ Findings are grouped by theme, not by reviewer. Independent agreement between re
 **Do I need the harness-architect agent?** No — it's an optional upgrade for harness-change reviews. Without it you get the three-reviewer core plus an honest note that the harness-fit lens didn't run.
 
 **Does it re-review things the first-principles-reviewer already saw?** No — if that agent already reviewed the same artifact this session (e.g. via `/rev`'s drift check), gauntlet reuses that output in synthesis instead of dispatching twice.
+
+---
+
+**Up next:** [/rev — the routine tier](rev.md) · [The six agents](agents.md) · [/first-principles](first-principles.md) · [Tips & FAQ](tips-and-faq.md) · [All docs](README.md)

@@ -1,5 +1,7 @@
 # agent-prompt-engineering — say it exactly right
 
+[← Kit README](../README.md) · [All docs](README.md)
+
 > Generates precise, structured prompts using a 7-layer formula — for subagents, parallel swarms, multi-hour autonomous builds, or handoffs to a fresh session.
 
 ## What it's really for
@@ -58,3 +60,7 @@ Handoffs get a structured header (Created / Status / Branch), a `Last verified:`
 **What's a handoff, concretely?** A prompt file that hands known work to another Claude instance — typically pasted as the first message of a fresh session. The skill writes it, verifies its file references, stamps it, and tells you exactly how to launch it.
 
 **Does it work with `/gauntlet` and `/rev`?** Yes — high-stakes artifacts it produces (agent definitions, hook-installing handoffs) should go through [`/gauntlet`](gauntlet.md) before install, and finished work products through [`/rev`](rev.md).
+
+---
+
+**Up next:** [scaffold-project & open-work — where handoffs live](starter-tools.md) · [/gauntlet](gauntlet.md) · [/rev](rev.md) · [Tips & FAQ](tips-and-faq.md) · [All docs](README.md)

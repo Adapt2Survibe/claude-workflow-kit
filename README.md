@@ -51,9 +51,9 @@ Skip `chris-starter-tools` if you already have your own project-scaffolding or t
 
 ## What's inside
 
-### The seven skills
+Everything below links into the **[docs/ field guides](docs/README.md)** — per-tool guides with modes, tips, gotchas, and FAQ, plus [tips, chained workflows & learning order](docs/tips-and-faq.md).
 
-Each name links to its full field guide — modes, tips, gotchas, and FAQ.
+### The seven skills
 
 | Skill | What it does | Reach for it when… |
 |---|---|---|

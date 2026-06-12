@@ -1,5 +1,7 @@
 # /retro and /restart — session bookends
 
+[← Kit README](../README.md) · [All docs](README.md)
+
 Two small skills for the edges of a session: `/retro` saves the lessons when a session ends well; `/restart` gets you back in when one ends badly.
 
 ---
@@ -40,3 +42,7 @@ Over time that file becomes a dated history of what's working in how you and Cla
 - `pbcopy` is macOS-only; elsewhere it tells you to copy from the printed list rather than claiming "copied."
 - Privacy: Mode A shows last-message previews from *all* projects in one view. In a client context where that bleed matters, ask for the terse version (commands + project + age, no previews).
 - Read-only: it reads existing transcripts (only the tails — fast) and writes nothing.
+
+---
+
+**Up next:** [scaffold-project & open-work](starter-tools.md) · [/make-it-exist](make-it-exist.md) · [Tips & FAQ](tips-and-faq.md) · [All docs](README.md)
