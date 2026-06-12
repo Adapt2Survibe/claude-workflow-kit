@@ -1,0 +1,6 @@
+{
+  "name": "chris-workflow",
+  "description": "Workflow skills for Claude Code: agent-prompt-engineering, rev (post-build review router), gauntlet (pre-install reviewer wall), retro (end-of-session retrospective), restart (crash/session recovery), make-it-exist (ship a project skeleton), and first-principles (the Idiot Index reasoning method) — plus the review agents they dispatch.",
+  "author": { "name": "Chris", "url": "https://github.com/Adapt2Survibe" },
+  "keywords": ["workflow", "code-review", "agents", "prompt-engineering", "claude-code"]
+}

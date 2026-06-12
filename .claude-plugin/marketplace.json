@@ -1,0 +1,17 @@
+{
+  "name": "chris-tools",
+  "owner": { "name": "Adapt2Survibe" },
+  "description": "Chris's curated Claude Code workflow toolkit: the chris-workflow plugin (workflow skills + review agents) and chris-starter-tools (beginner-friendly scaffold and to-do skills).",
+  "plugins": [
+    {
+      "name": "chris-workflow",
+      "source": "./plugins/chris-workflow",
+      "description": "Chris's Claude Code workflow skills + the review agents they depend on: surgical agent-prompt engineering, post-build review router (rev), the gauntlet pre-install reviewer wall, end-of-session retro, crash/session recovery (restart), ship-the-skeleton (make-it-exist), and first-principles reasoning (the Idiot Index method)."
+    },
+    {
+      "name": "chris-starter-tools",
+      "source": "./plugins/chris-starter-tools",
+      "description": "Beginner-friendly starter skills: scaffold-project (create a clean starter folder from a short idea, with a secrets-aware .gitignore and an open-work/ tracker) and open-work (capture and track deferred to-dos inside a project)."
+    }
+  ]
+}

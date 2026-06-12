@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+
+# Secrets — never commit (this is a PUBLIC repo)
+.env
+.env.*
+*.key
+*.pem
+credentials*
+secrets/
+
+# Local build-management surface — NOT part of the public plugin deliverable.
+# The public repo ships only README.md + .claude-plugin/ + plugins/.
+# (anchored to repo root with a leading slash — plugins/.../skills/open-work
+# is a SHIPPED skill and must not match)
+/CLAUDE.md
+/agent-log.md
+/open-work/
+/.remember/

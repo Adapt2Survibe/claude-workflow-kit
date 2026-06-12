@@ -1,0 +1,6 @@
+{
+  "name": "chris-starter-tools",
+  "description": "Beginner-friendly starter skills for Claude Code: scaffold-project (create a clean, minimal starter folder from a short idea, with a secrets-aware .gitignore and an open-work/ tracker) and open-work (capture and track deferred to-dos inside a project).",
+  "author": { "name": "Chris", "url": "https://github.com/Adapt2Survibe" },
+  "keywords": ["scaffold", "project-setup", "open-work", "todo", "claude-code"]
+}
